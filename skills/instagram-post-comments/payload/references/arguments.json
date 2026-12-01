@@ -1,0 +1,51 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "code_or_url",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "帖子Shortcode或URL",
+      "descriptionEn": "Post shortcode or URL",
+      "example": "DRhvwVLAHAG",
+      "schema": {
+        "type": "string",
+        "description": "帖子Shortcode或URL/Post shortcode or URL",
+        "title": "Code Or Url"
+      }
+    },
+    {
+      "name": "sort_by",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "排序方式: recent(最新) 或 popular(热门)",
+      "descriptionEn": "Sort by: recent or popular",
+      "example": "recent",
+      "schema": {
+        "type": "string",
+        "description": "排序方式: recent(最新) 或 popular(热门)/Sort by: recent or popular",
+        "default": "recent",
+        "title": "Sort By"
+      }
+    },
+    {
+      "name": "pagination_token",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "分页token",
+      "descriptionEn": "Pagination token",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "分页token/Pagination token",
+        "default": "",
+        "title": "Pagination Token"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
